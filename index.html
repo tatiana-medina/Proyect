@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Académico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #eef2f5; }
+        header, footer { background: #0B132B; color: white; padding: 10px 0; }
+        .nav-link { color: #B6F9C9 !important; font-weight: 500; }
+        .card-box { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+        .btn-login { background-color: #A3D2CA; border-color: #A3D2CA; color: #0B132B; }
+        .btn-register { background-color: #B6F9C9; border-color: #B6F9C9; color: #0B132B; }
+        .btn-panel { background-color: #0B132B; border-color: #0B132B; color: white; }
+    </style>
+</head>
+<body>
+
+<header class="mb-4">
+    <div class="container d-flex justify-content-between align-items-center">
+        <h3 class="mb-0">Sistema Académico</h3>
+        <nav>
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="frontend_tabs.html" class="nav-link">CRUD</a>
+            <a href="index.html" class="nav-link" onclick="logout()">Cerrar sesión</a>
+        </nav>
+    </div>
+</header>
+
+<div class="container py-5">
+
+    <div class="row justify-content-center mb-5">
+        <div class="col-md-6 card-box text-center">
+            <h3 class="mb-4">Acceso al Sistema</h3>
+            <div class="d-grid gap-3">
+                <a href="login.html" class="btn btn-login btn-lg">Iniciar Sesión</a>
+                <a href="register.html" class="btn btn-register btn-lg">Registrarse</a>
+                <a href="frontend_tabs.html" class="btn btn-panel btn-lg">Gestión Académica</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-box">
+        <h3 class="text-secondary">Integridad del Sistema</h3>
+        <p>Este sistema ha sido diseñado bajo principios de integridad de datos...</p>
+        <ul>
+            <li>Los datos cumplan con el formato requerido.</li>
+            <li>No se dupliquen registros.</li>
+            <li>Los cambios se almacenen de forma consistente.</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer class="text-center mt-5">
+    <div class="container">
+        <p class="mb-0">&copy; 2025 Sistema Académico - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<script>
+function logout(){
+    alert("Has cerrado sesión");
+}
+</script>
+
+</body>
+</html>
+e
